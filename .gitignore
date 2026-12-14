@@ -1,0 +1,15 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Dependencies
+lib/
+
+# Env
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
